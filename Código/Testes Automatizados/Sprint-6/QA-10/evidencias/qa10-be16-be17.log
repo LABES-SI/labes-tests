@@ -1,0 +1,65 @@
+uv : warning: `VIRTUAL_ENV=.venv-qa09` does not match the project environment path `labes-api\.venv` and will be ignored; use `--active` to target the active 
+environment instead
+No linha:1 caractere:1
++ uv run --project .\labes-api --frozen python -m pytest ".\Código\Test ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: `VIRTU...ronment instead:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+============================= test session starts =============================
+platform win32 -- Python 3.12.2, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\karen\labes-tests\labes-api\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\karen\labes-tests
+plugins: anyio-4.13.0, asyncio-1.4.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 46 items
+
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_001_taxas_preservam_os_tres_estados PASSED [  2%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_002_indicador_sem_registro_nao_e_zero PASSED [  4%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_003_ano_padrao_e_o_mais_recente PASSED [  6%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_004_indicadores_seguem_ordem_do_catalogo PASSED [  8%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_005_data_carga_convertida_para_data_utc PASSED [ 10%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_006_metodologia_permanece_nao_homologada PASSED [ 13%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_007_municipio_inexistente_rejeitado PASSED [ 15%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_008_ano_fora_do_intervalo_rejeitado PASSED [ 17%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_009_dependencia_invalida_rejeitada PASSED [ 19%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests/test_qa10_be16_regras_servico.py::test_be16_010_indicadores_repetidos_rejeitados PASSED [ 21%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_http/test_qa10_be16_contrato_http.py::test_qa10_001_endpoint_filtros_retorna_contrato PASSED [ 23%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_http/test_qa10_be16_contrato_http.py::test_qa10_002_endpoint_visao_geral_retorna_taxas PASSED [ 26%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_http/test_qa10_be16_contrato_http.py::test_qa10_003_endpoint_preserva_zero_e_marcador PASSED [ 28%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_http/test_qa10_be16_contrato_http.py::test_qa10_004_endpoint_retorna_sem_registro PASSED [ 30%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_http/test_qa10_be16_contrato_http.py::test_qa10_005_endpoint_rejeita_ano_invalido PASSED [ 32%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_http/test_qa10_be16_contrato_http.py::test_qa10_006_endpoint_rejeita_municipio_inexistente PASSED [ 34%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_http/test_qa10_be16_contrato_http.py::test_qa10_007_endpoint_rejeita_indicadores_repetidos PASSED [ 36%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_http/test_qa10_be16_contrato_http.py::test_qa10_008_openapi_documenta_endpoints_be16 PASSED [ 39%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_periodo_completo_ordenado_taxa_oficial_e_variacao_dad09 PASSED [ 41%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_periodo_reduzido_2023_2024_e_aceito PASSED [ 43%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_filtros_de_rede_localizacao_etapa_e_serie_sao_respeitados PASSED [ 45%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_zero_e_taxa_valida_e_nao_e_transformada_em_ausencia PASSED [ 47%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_combinacao_sem_registro_nao_e_zero_nem_interpolada PASSED [ 50%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_variacao_indisponivel_quando_extremo_tem_marcador PASSED [ 52%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params0] PASSED [ 54%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params1] PASSED [ 56%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params2] PASSED [ 58%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params3] PASSED [ 60%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params4] PASSED [ 63%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params5] PASSED [ 65%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params6] PASSED [ 67%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params7] PASSED [ 69%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_rejeita_periodo_ou_filtros_invalidos[params8] PASSED [ 71%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_municipio_inexistente_retorna_404 PASSED [ 73%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_openapi_documenta_rota_e_parametros PASSED [ 76%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_filtro_de_rede_nao_se_mistura_com_agregado_total PASSED [ 78%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_metadado_data_carga_considera_somente_municipio_e_periodo PASSED [ 80%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_falha_sqlalchemy_retorna_503_warehouse_unavailable PASSED [ 82%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_falha_inesperada_retorna_500_internal_error PASSED [ 84%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_taxas_respeitam_limites_percentuais[0-200] PASSED [ 86%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_taxas_respeitam_limites_percentuais[100-200] PASSED [ 89%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_taxas_respeitam_limites_percentuais[-0.01-503] PASSED [ 91%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_taxas_respeitam_limites_percentuais[100.01-503] PASSED [ 93%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_preserva_precisao_decimal_na_taxa_e_variacao PASSED [ 95%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_ano_intermediario_sem_registro_nao_e_interpolado PASSED [ 97%]
+C¾digo/Testes Automatizados/Sprint-6/QA-10/tests_be17/test_qa10_be17_serie_temporal.py::test_filtro_publica_preserva_agregado_na_serie_temporal PASSED [100%]
+
+- generated xml file: C:\Users\karen\labes-tests\C¾digo\Testes Automatizados\Sprint-6\QA-10\evidencias\qa10-be16-be17.xml -
+============================= 46 passed in 1.36s ==============================
